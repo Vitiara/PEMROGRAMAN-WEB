@@ -1,0 +1,266 @@
+<!doctype html>
+<html>
+  <head>
+    <title>CSS Layouting: Margin</title>
+    <style>
+      .div {
+        display: inline-block;
+      }
+
+      /* DISPLAY MARGIN */
+      .margin1 {
+        width: 120px;
+        height: 120px;
+        background-color: lightblue;
+        margin-top: 10px;
+        margin-right: 0px;
+        margin-left: 30px;
+      }
+      .margin2 {
+        width: 100px;
+        height: 100px;
+        background-color: purple;
+        margin-right: 0px;
+        margin-bottom: 50px;
+        margin-left: 50px;
+      }
+
+      /* DISPLAY BORDER */
+      .border1 {
+        width: 120px;
+        height: 120px;
+        background-color: yellow;
+        margin-top: 10px;
+        margin-left: 30px;
+        border-left: 5px dashed grey;
+      }
+
+      .border2 {
+        width: 100px;
+        height: 100px;
+        background-color: green;
+        margin-left: -50px;
+        border-top: 10px dotted white;
+      }
+
+      /* DISPLAY PADDING */
+      .padding1 {
+        width: 120px;
+        height: 120px;
+        background-color: aquamarine;
+        margin-top: 10px;
+        margin-left: 30px;
+        border-left: 5px dashed violet;
+        padding-left: 50px;
+      }
+
+      .padding2 {
+        width: 100px;
+        height: 100px;
+        background-color: brown;
+        margin-left: 50px;
+        border-top: 10px dotted white;
+        padding-top: 30px;
+      }
+
+      /* DISPLAY BOX SIZING */
+      .box1 {
+        width: 120px;
+        height: 120px;
+        background-color: aquamarine;
+        margin-top: 10px;
+        margin-left: 30px;
+        border-left: 5px dashed violet;
+        padding-left: 50px;
+      }
+
+      .box2 {
+        width: 100px;
+        height: 100px;
+        background-color: brown;
+        margin-left: 50px;
+        border-top: 10px dotted white;
+        padding-top: 30px;
+        box-sizing: border-box;
+      }
+
+      /* DISPLAY FLOAT LEFT */
+      .container {
+        background-color: pink;
+        margin: auto;
+        width: 500px;
+        padding: 5px;
+      }
+
+      .gambar {
+        height: 150px;
+        width: 150px;
+        float: left;
+        margin: 5px;
+      }
+      /* DISPLAY FLOAT RIGHT */
+      .gambar2 {
+        height: 150px;
+        width: 150px;
+        float: right;
+        margin: 5px;
+      }
+
+      .tulisan {
+        font-family: "Courier New", Courier, monospace;
+        color: brown;
+      }
+
+      .clear {
+        clear: left;
+      }
+
+      /* DISPLAY IMAGE GALLERY */
+      .containerimg {
+        margin: auto;
+        width: 500px;
+      }
+
+      .galeri {
+        width: 100px;
+        height: 100px;
+        margin: 5px;
+        background-color: lightgreen;
+        float: left;
+        text-align: center;
+        line-height: 100px;
+      }
+
+      .clear {
+        clear: left;
+      }
+
+      /* DISPLAY MULTI-COLUMN LAYOUT */
+      .containermulti {
+        margin: auto;
+        width: 800px;
+      }
+
+      .sidebar {
+        width: 150px;
+        height: 500px;
+        background-color: lightcoral;
+        float: left;
+      }
+
+      .main {
+        width: 500px;
+        height: 500px;
+        background-color: green;
+        float: left;
+      }
+
+      .rightbar {
+        width: 150px;
+        height: 500px;
+        background-color: red;
+        float: left;
+      }
+
+      /* DISPLAY POSITION */
+      .containerposition {
+        margin: auto;
+        width: 800px;
+        height: 2000px;
+      }
+
+      .sideposi {
+        margin-top: 600px;
+        background-color: lightgreen;
+      }
+
+      .mainposi {
+        background-color: lightgrey;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+      }
+
+      .rightposi {
+        background-color: paleturquoise;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- DISPLAY MARGIN -->
+    <div class="margin1">INI DISPLAY MARGIN</div>
+    <div class="margin2">INI DISPLAY MARGIN</div>
+
+    <!-- DISPLAY BORDER -->
+    <div class="border1">INI DISPLAY BORDER</div>
+    <div class="border2">INI DISPLAY BORDER</div>
+
+    <!-- DISPLAY PADDING -->
+    <div class="padding1">INI DISPLAY PADDING</div>
+    <div class="padding2">INI DISPLAY PADDING</div>
+
+    <!-- DISPLAY BOX SIZING -->
+    <div class="box1">INI DISPLAY BOX SIZING</div>
+    <div class="box2">INI DISPLAY BOX SIZING</div>
+
+    <!-- DISPLAY BOX SIZING DENGAN FLOAT LEFT-->
+    <div class="container">
+      <img
+        class="gambar"
+        src="https://i.pinimg.com/1200x/5d/5a/93/5d5a93d474d9ed4ce1866527be582334.jpg"
+      />
+      <p class="tulisan">
+        Keadaan saya setelah begadang ngerjain tugas dan besok masuk kelas jam 8
+      </p>
+    </div>
+    <div class="clear"></div>
+
+    <!-- DISPLAY BOX SIZING DENGAN FLOAT RIGHT -->
+    <div class="container">
+      <img
+        class="gambar2"
+        src="https://i.pinimg.com/736x/86/f3/44/86f344e0aea3ee980859b9e4ffa86824.jpg"
+      />
+      <p class="tulisan">
+        MEMINTA NILAI A DENGAN KUMPULAN MEME DARI PINTEREST 🙏🏻🙏🏻🙏🏻
+      </p>
+    </div>
+    <div class="clear"></div>
+
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <!-- DISPLAY IMAGE GALLERY -->
+    <div class="containerimg">
+      <div class="galeri">1</div>
+      <div class="galeri">2</div>
+      <div class="galeri">3</div>
+      <div class="galeri">4</div>
+      <div class="galeri">5</div>
+      <div class="galeri">6</div>
+      <div class="galeri">7</div>
+      <div class="galeri">8</div>
+      <div class="galeri">9</div>
+      <div class="galeri">10</div>
+    </div>
+    <div class="clear"></div>
+    Teks selanjutnya akan di bawah, tidak di samping
+
+    <!-- DISPLAY MULTI-COLUMN LAYOUT -->
+    <div class="containermulti">
+      <div class="sidebar">1</div>
+      <div class="main">2</div>
+      <div class="rightbar">3</div>
+    </div>
+
+    <!-- DISPLAY POSITION -->
+    <div class="containerposition">
+      <div class="sideposi">1</div>
+      <div class="mainposi">2</div>
+      <div class="rightposi">3</div>
+    </div>
+  </body>
+</html>

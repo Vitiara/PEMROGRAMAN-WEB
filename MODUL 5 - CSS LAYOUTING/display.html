@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+  <head>
+    <title>CSS Layouting: Display</title>
+    <!-- INLINE BLOCK -->
+    <style>
+      .navigasi {
+        text-align: center;
+      }
+      .navigasi li {
+        display: inline-block;
+        background-color: red;
+        width: 150px;
+        height: 150px;
+      }
+        .navsatu {
+          text-align: left;
+        }
+
+        .navsatu li {
+          display: inline-block;
+          background-color: blueviolet;
+          width: 150px;
+          height: 150px;
+          margin-bottom: 5px;
+        }
+
+        .navdua {
+          text-align: right;
+        }
+
+        .navdua {
+          display: none;
+          background-color: brown;
+          width: 150px;
+          height: 150px;
+        }
+
+        .navtiga {
+          text-align: center;
+        }
+
+        .navtiga {
+          display: inline;
+          background-color: blue;
+          width: 150px;
+          height: 150px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TAMPILAN DISPLAY INLINE BLOCK -->
+    <div class="header">
+      <h1>SELAMAT DATANG DI WEBKU</h1>
+    </div>
+    <div class="navigasi">
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">PROFIL</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <h2>Bagian ini adalah isi Web</h2>
+      <p>Lorem Ipsum</p>
+    </div>
+
+    <!-- TAMPILAN DISPLAY BLOCK -->
+    <div class="header">
+      <h1>SELAMAT DATANG DI WEB DALAM TAMPILAN DISPLAY BLOCK</h1>
+    </div>
+    <div class="navsatu">
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">PROFIL</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <h2>Bagian ini adalah isi Web</h2>
+      <p>Lorem Ipsum</p>
+    </div>
+
+    <!-- TAMPILAN DISPLAY NONE -->
+    <div class="header">
+      <h1>SELAMAT DATANG DI WEB DALAM TAMPILAN DISPLAY NONE</h1>
+    </div>
+    <div class="navdua">
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">PROFIL</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <h2>Bagian ini adalah isi Web</h2>
+      <p>Lorem Ipsum</p>
+    </div>
+
+    <!-- TAMPILAN DISPLAY INLINE -->
+    <div class="header">
+      <h1>SELAMAT DATANG DI WEB DALAM TAMPILAN DISPLAY INLINE</h1>
+    </div>
+    <div class="navtiga">
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">PROFIL</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <h2>Bagian ini adalah isi Web</h2>
+      <p>Lorem Ipsum</p>
+    </div>
+  </body>
+</html>
