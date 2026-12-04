@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Konversi Nilai Angka ke Huruf</title>
+    <script>
+      function konversiNilai() {
+        var nilai = parseFloat(document.getElementById("nilaiAngka").value);
+        var huruf = "";
+
+        if (isNaN(nilai) || nilai < 0 || nilai > 100) {
+          huruf = "Input tidak valid (0 - 100)";
+        } else if (nilai <= 40) {
+          huruf = "E";
+        } else if (nilai <= 55) {
+          huruf = "D";
+        } else if (nilai <= 60) {
+          huruf = "C";
+        } else if (nilai <= 70) {
+          huruf = "B";
+        } else if (nilai <= 80) {
+          huruf = "AB";
+        } else {
+          huruf = "A";
+        }
+        document.getElementById("nilaiHuruf").value = huruf;
+      }
+    </script>
+  </head>
+  <body>
+    <h3>Konversi Nilai Angka Menjadi Nilai Huruf</h3>
+    <form>
+      <p>
+        Nilai Angka (0 - 100) :
+        <input type="text" id="nilaiAngka" />
+      </p>
+      <p>
+        <input type="button" value="Konversi" onclick="konversiNilai()" />
+        <input type="reset" value="reset" />
+      </p>
+      <p>
+        Nilai Huruf :
+        <input type="text" id="nilaiHuruf" readonly />
+      </p>
+    </form>
+  </body>
+</html>
