@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f2f4;
+  color: #2f2c33;
+  padding: 24px 12px;
+}
+
+/* Wadah utama di tengah layar */
+.container {
+  width: min(860px, 100%);
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #dfdbe0;
+  box-shadow: 0 10px 30px rgba(47, 44, 51, 0.08);
+}
+
+/* Bagian Judul Atas */
+.header {
+  padding: 18px 20px 12px;
+  background-color: #faf6f0;
+}
+
+.header h1 {
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: #7d5067;
+}
+
+/* Navigasi Bar (3 Kotak Sejajar) */
+.navbar {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  background-color: #d8ccd2;
+}
+
+.navbar a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  background-color: #4a3f46;
+  color: #faf6f0;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  border: 2px solid #2f2c33;
+  transition: background-color 0.2s ease;
+}
+
+.navbar a:hover {
+  background-color: #9e6b84;
+}
+
+/* Banner Gambar */
+.hero-banner {
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(135deg, #d6c5cd 0%, #9e6b84 100%);
+  overflow: hidden;
+  border-bottom: 1px solid #dfdbe0;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Layout 2 Kolom (Sidebar Kiri + Konten Kanan) */
+.main-wrapper {
+  display: flex;
+  min-height: 360px;
+}
+
+/* Sidebar Kiri: Tentang Aku */
+.sidebar {
+  width: 34%;
+  background-color: #7d5067;
+  color: #faf6f0;
+  padding: 28px 22px;
+  line-height: 1.65;
+}
+
+.sidebar h2 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #d6c5cd;
+}
+
+.sidebar p {
+  font-size: 13px;
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+/* Konten Kanan: Kotak SD-S1 & Cerita */
+.content {
+  width: 66%;
+  background-color: #faf6f0;
+  padding: 28px 24px;
+}
+
+/* Grid 4 Kotak Pendidikan */
+.edu-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.edu-box {
+  flex: 1;
+  height: 82px;
+  background-color: #9e6b84;
+  color: #ffffff;
+  border: 2px solid #4a3f46;
+  outline: 3px solid #faf6f0;
+  box-shadow: 0 4px 10px rgba(47, 44, 51, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Teks Kisah Sekolahku */
+.story p {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #3d3940;
+  text-align: justify;
+}
+
+/* Footer */
+.footer {
+  background-color: #3f3840;
+  color: #faf6f0;
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 680px) {
+  .main-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar,
+  .content {
+    width: 100%;
+  }
+
+  .edu-grid {
+    flex-wrap: wrap;
+  }
+
+  .edu-box {
+    min-width: calc(50% - 7px);
+  }
+}

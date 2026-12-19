@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Portofolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>WEB PORTOFOLIO</h1>
+      </header>
+
+      <!-- NAVIGASI (3 Menu Kotak di Atas Banner) -->
+      <nav class="navbar">
+        <a href="#tentang">Tentang Aku</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <!-- BANNER GAMBAR -->
+      <div class="hero-banner">
+        <img
+          src="https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yMThiYXRjaDktbXludC0zOC1qb2I1OTguanBn.jpg"
+          alt="Banner Portofolio"
+          onerror="this.style.display = 'none'"
+        />
+      </div>
+
+      <!-- KONTEN UTAMA (2 Kolom: Sidebar Kiri & Konten Kanan) -->
+      <div class="main-wrapper">
+        <!-- Kolom Kiri: Tentang Aku -->
+        <aside class="sidebar" id="tentang">
+          <h2>TENTANG AKU</h2>
+          <p>
+            Halo! Saya seorang mahasiswa yang sedang mempelajari pengembangan
+            web, HTML, dan CSS Layouting. Saya menyukai desain antarmuka yang
+            rapi, fungsional, dan mudah digunakan.
+          </p>
+          <p>
+            Melalui halaman portofolio sederhana ini, saya membagikan sedikit
+            cerita mengenai latar belakang pendidikan dan minat saya di bidang
+            teknologi informasi.
+          </p>
+        </aside>
+
+        <!-- Kolom Kanan: Kotak Pendidikan & Deskripsi -->
+        <main class="content" id="pendidikan">
+          <div class="edu-grid">
+            <div class="edu-box">SD</div>
+            <div class="edu-box">SMP</div>
+            <div class="edu-box">SMA</div>
+            <div class="edu-box">S1</div>
+          </div>
+
+          <div class="story">
+            <p>
+              <strong>Kisah Sekolahku :</strong> Perjalanan pendidikan saya
+              dimulai dari jenjang sekolah dasar hingga saat ini menempuh
+              pendidikan tinggi. Setiap jenjang memberikan banyak pengalaman
+              berharga, teman baru, serta wawasan yang membentuk minat saya
+              dalam dunia pemrograman dan desain web.
+            </p>
+          </div>
+        </main>
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="footer" id="kontak">
+        <p>&copy; 2026 Web Portofolio | Tugas Praktikum CSS Layouting</p>
+      </footer>
+    </div>
+  </body>
+</html>
