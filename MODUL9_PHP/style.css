@@ -1,0 +1,44 @@
+body {
+  font-family: "Roboto", sans-serif;
+  color: #000;
+}
+
+.judul {
+  background-color: #87d1d8;
+  padding: 10px;
+  text-align: center;
+}
+
+.judul h1,
+.judul h2,
+.judul h3 {
+  margin: 8px 0;
+}
+
+a {
+  color: #0066cc;
+  padding: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.edit {
+  color: #1e88e5;
+}
+
+.hapus {
+  color: #e53935;
+}
+
+.table {
+  border-collapse: collapse;
+}
+
+table.table tr th,
+table.table tr td {
+  padding: 10px 20px;
+}
